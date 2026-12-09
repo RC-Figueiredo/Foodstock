@@ -1,6 +1,9 @@
 # Foodstock
 Prova de DDM
 
+Renato de Costa Figueiredo
+Vinicius Rodrigues de Queirós
+Pietro Novaga Giro
 
 # Apresentação
 O FoodStock é um aplicativo desenvolvido com o objetivo de facilitar o gerenciamento e o controle de produtos e alimentos. A proposta é oferecer uma maneira simples e organizada de registrar os produtos, acompanhar suas quantidades e controlar suas datas de validade.
